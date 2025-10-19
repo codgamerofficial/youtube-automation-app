@@ -1,0 +1,214 @@
+# Flutter/Dart specific
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+flutter_*.log
+ios/Flutter/.last_build_id
+android/.gradle
+android/app/build/
+android/build/
+gradle-wrapper.jar
+gradle-wrapper.properties
+**/Flutter/Release/
+**/Flutter/Profile/
+**/Flutter/Debug/
+
+# Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# API Keys and Secrets (Security)
+lib/src/core/config/api_config.dart
+**/secrets.json
+**/.env
+**/config.json
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Platform specific
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Linux
+*~
+
+# Android
+*.apk
+*.ap_
+*.dex
+bin/
+gen/
+.gradle/
+build/
+proguard/
+*.log
+.navigation/
+captures/
+*.jks
+*.keystore
+
+# iOS
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Web
+*.js.map
+*.css.map
+*.ts.map
+*.min.js
+*.min.css
+
+# Testing
+test-results/
+coverage/
+.nyc_output
+
+# Documentation
+docs/_build/
+*.pdf
+*.doc
+*.docx
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Application specific
+**/android/app/src/main/res/values/google_maps_api.xml
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/ios/Runner/Runner-Bridging-Header.h
+**/macos/Runner/GeneratedPluginRegistrant.swift
+**/windows/runner/generated_plugin_registrant.h
+**/windows/runner/generated_plugin_registrant.cc
+**/linux/runner/generated_plugin_registrant.h
+**/linux/runner/generated_plugin_registrant.cc
+
+# Local development
+.hot-reload
+.dev/
+.debug/
